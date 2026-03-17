@@ -1,0 +1,20 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "74842720+yam-1111@users.noreply.github.com",
+                "Name": "yam-1111"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Finder inspired global menu placeholder.",
+        "Icon": "system-file-manager",
+        "Id": "org.yam1111.fugazzimenu",
+        "License": "GPL-2.0+",
+        "Name": "Fugazzi Menu",
+        "Version": "0.1.0",
+        "Website": "https://kde.org"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

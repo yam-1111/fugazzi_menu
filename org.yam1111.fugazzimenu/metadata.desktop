@@ -1,0 +1,17 @@
+[Desktop Entry]
+Name=Fugazzi Menu
+Comment=Finder inspired global menu placeholder.
+Icon=system-file-manager
+Type=Service
+X-KDE-PluginInfo-Author=yam-1111
+X-KDE-PluginInfo-Email=74842720+yam-1111@users.noreply.github.com
+X-KDE-PluginInfo-Name=org.yam1111.fugazzimenu
+X-KDE-PluginInfo-Version=0.1.0
+X-KDE-PluginInfo-Website=https://kde.org
+X-KDE-PluginInfo-Category=Utilities
+X-KDE-PluginInfo-Depends=
+X-KDE-PluginInfo-License=GPL-2.0+
+X-KDE-PluginInfo-EnabledByDefault=true
+X-Plasma-API=declarativeappletscript
+X-Plasma-MainScript=ui/main.qml
+X-Plasma-DefaultSize=280,30

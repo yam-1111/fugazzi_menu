@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd" >
+  <kcfgfile name=""/>
+  <group name="General">
+    <entry name="menuBarWidth" type="Int">
+      <default>350</default>
+    </entry>
+    <entry name="showFauxMenu" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showFileMenu" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showEditMenu" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showWindowMenu" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showViewMenu" type="Bool">
+      <default>true</default> 
+    </entry>
+    <entry name="showGoMenu" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showHelpMenu" type="Bool">
+      <default>true</default>
+    </entry>
+  </group>
+</kcfg>
